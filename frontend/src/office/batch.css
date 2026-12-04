@@ -1,0 +1,246 @@
+.office-batch-page {
+  width: 100%;
+}
+
+
+/* HEADER */
+
+.office-batch-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.office-batch-header h1 {
+  margin: 0;
+  color: #172a53;
+  font-size: 28px;
+}
+
+.office-batch-header p {
+  margin-top: 6px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+
+/* SEARCH */
+
+.office-batch-search {
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.office-batch-search input {
+  width: 100%;
+  box-sizing: border-box;
+
+  padding: 13px 16px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+
+  font-size: 14px;
+  outline: none;
+}
+
+.office-batch-search input:focus {
+  border-color: #1f2937;
+}
+
+
+/* COUNT */
+
+.office-batch-count {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 20px;
+}
+
+.office-batch-count h2 {
+  margin: 0;
+
+  color: #1f2937;
+  font-size: 20px;
+}
+
+.office-batch-count span {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+
+/* CARD GRID */
+
+.office-batch-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(280px, 1fr));
+
+  gap: 20px;
+}
+
+
+/* CARD */
+
+.office-batch-card {
+  background: white;
+
+  border-radius: 14px;
+
+  padding: 22px;
+
+  border: 1px solid #e5e7eb;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.office-batch-card:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+/* CARD TOP */
+
+.batch-card-top {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 18px;
+}
+
+.batch-id {
+  font-size: 14px;
+  font-weight: 600;
+
+  color: #374151;
+}
+
+.batch-status {
+  padding: 5px 10px;
+
+  border-radius: 20px;
+
+  background: #dcfce7;
+  color: #166534;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+/* COURSE */
+
+.office-batch-card h3 {
+  margin: 0 0 20px 0;
+
+  color: #111827;
+
+  font-size: 20px;
+}
+
+
+/* DETAILS */
+
+.batch-card-details {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 16px;
+
+  margin-bottom: 22px;
+}
+
+.batch-card-details div {
+  display: flex;
+  flex-direction: column;
+
+  gap: 4px;
+}
+
+.batch-card-details span {
+  font-size: 12px;
+
+  color: #9ca3af;
+}
+
+.batch-card-details strong {
+  font-size: 14px;
+
+  color: #374151;
+
+  font-weight: 500;
+}
+
+
+/* VIEW BUTTON */
+
+.view-batch-button {
+  width: 100%;
+
+  padding: 11px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #172a53;
+  color: white;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease;
+}
+
+.view-batch-button:hover {
+  background: #2b3d65;
+}
+
+
+/* EMPTY */
+
+.no-batches {
+  grid-column: 1 / -1;
+
+  background: white;
+
+  border-radius: 12px;
+
+  padding: 50px;
+
+  text-align: center;
+
+  color: #6b7280;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+  .office-batch-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .batch-card-details {
+    grid-template-columns: 1fr;
+  }
+
+}

@@ -1,0 +1,610 @@
+.assignment-details-page {
+    padding: 30px;
+    min-height: 100vh;
+    background: #f7f8fa;
+}
+
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+
+.assignment-details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+
+.assignment-details-header h1 {
+    margin: 8px 0 5px;
+    font-size: 28px;
+    color: #1f2937;
+}
+
+.assignment-details-header p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.back-link {
+    border: none;
+    background: none;
+    padding: 0;
+    color: #2563eb;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.assignment-header-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.edit-assignment-button,
+.delete-assignment-button {
+    border: none;
+    padding: 10px 16px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.edit-assignment-button {
+    background: #2563eb;
+    color: white;
+}
+
+.delete-assignment-button {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+
+/* ============================================================
+   ASSIGNMENT DETAILS CARD
+   ============================================================ */
+
+.assignment-details-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.assignment-card-title {
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.assignment-card-title h2 {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 21px;
+    color: #111827;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-badge.active {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.status-badge.inactive {
+    background: #f3f4f6;
+    color: #6b7280;
+}
+
+
+/* ============================================================
+   INFO GRID
+   ============================================================ */
+
+.assignment-info-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 25px 0;
+}
+
+.assignment-info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.assignment-info-item span {
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.assignment-info-item strong {
+    color: #111827;
+    font-size: 15px;
+}
+
+
+/* ============================================================
+   TEACHER FILE
+   ============================================================ */
+
+.teacher-assignment-file {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    background: #f8fafc;
+    border: 1px solid #e5e7eb;
+    border-radius: 9px;
+}
+
+.teacher-assignment-file > div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.file-icon {
+    font-size: 24px;
+}
+
+.teacher-assignment-file strong {
+    display: block;
+    color: #111827;
+}
+
+.teacher-assignment-file p {
+    margin: 4px 0 0;
+    font-size: 12px;
+    color: #6b7280;
+}
+
+.download-button {
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 9px 14px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.no-file {
+    color: #9ca3af;
+    font-size: 13px;
+}
+
+
+/* ============================================================
+   SUBMISSION SUMMARY
+   ============================================================ */
+
+.submission-summary-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 20px 25px;
+    margin-bottom: 20px;
+}
+
+.submission-summary-card > div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.summary-label {
+    color: #6b7280;
+    font-size: 12px;
+}
+
+.submission-summary-card strong {
+    color: #111827;
+    font-size: 22px;
+}
+
+.summary-divider {
+    height: 40px;
+    width: 1px;
+    background: #e5e7eb;
+}
+
+.submission-summary-text {
+    margin-left: auto;
+}
+
+.submission-summary-text p {
+    margin: 3px 0 0;
+    color: #6b7280;
+    font-size: 12px;
+}
+
+
+/* ============================================================
+   STUDENT SUBMISSIONS
+   ============================================================ */
+
+.student-submissions-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    margin: 0 0 5px;
+    font-size: 20px;
+    color: #111827;
+}
+
+.section-heading p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.submission-count {
+    padding: 7px 12px;
+    background: #eff6ff;
+    color: #2563eb;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* ============================================================
+   TABLE
+   ============================================================ */
+
+.submission-table-wrapper {
+    overflow-x: auto;
+}
+
+.submission-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.submission-table th {
+    text-align: left;
+    padding: 13px;
+    background: #f8fafc;
+    color: #6b7280;
+    font-size: 12px;
+    font-weight: 600;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.submission-table td {
+    padding: 15px 13px;
+    border-bottom: 1px solid #f0f0f0;
+    color: #374151;
+    font-size: 13px;
+}
+
+.submission-table tr:last-child td {
+    border-bottom: none;
+}
+
+.submission-file-name {
+    color: #4b5563;
+    font-size: 12px;
+}
+
+.submission-download-button {
+    border: 1px solid #2563eb;
+    background: white;
+    color: #2563eb;
+    padding: 7px 11px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.submission-download-button:hover {
+    background: #eff6ff;
+}
+
+
+/* ============================================================
+   NO SUBMISSIONS
+   ============================================================ */
+
+.no-submissions {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.no-submissions-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.no-submissions h3 {
+    margin: 0 0 7px;
+    color: #374151;
+}
+
+.no-submissions p {
+    margin: 0;
+    color: #9ca3af;
+    font-size: 13px;
+}
+
+
+/* ============================================================
+   POPUP
+   ============================================================ */
+
+.assignment-popup-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.assignment-popup {
+    width: 100%;
+    max-width: 520px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+}
+
+.assignment-popup-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 22px;
+}
+
+.assignment-popup-header h2 {
+    margin: 0 0 5px;
+    color: #111827;
+    font-size: 21px;
+}
+
+.assignment-popup-header p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.popup-close-button {
+    border: none;
+    background: none;
+    font-size: 25px;
+    color: #6b7280;
+    cursor: pointer;
+}
+
+
+/* ============================================================
+   FORM
+   ============================================================ */
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 7px;
+    color: #374151;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    outline: none;
+    font-size: 13px;
+    background: white;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #2563eb;
+}
+
+.form-group small {
+    display: block;
+    margin-top: 6px;
+    color: #6b7280;
+    font-size: 11px;
+}
+
+
+/* ============================================================
+   POPUP ACTIONS
+   ============================================================ */
+
+.popup-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.cancel-button,
+.save-button,
+.confirm-delete-button {
+    border: none;
+    padding: 10px 16px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.cancel-button {
+    background: #f3f4f6;
+    color: #374151;
+}
+
+.save-button {
+    background: #2563eb;
+    color: white;
+}
+
+.confirm-delete-button {
+    background: #dc2626;
+    color: white;
+}
+
+.cancel-button:disabled,
+.save-button:disabled,
+.confirm-delete-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* ============================================================
+   DELETE POPUP
+   ============================================================ */
+
+.delete-confirmation-popup {
+    width: 100%;
+    max-width: 420px;
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.delete-icon {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.delete-confirmation-popup h2 {
+    margin: 0 0 10px;
+    color: #111827;
+    font-size: 21px;
+}
+
+.delete-confirmation-popup p {
+    color: #6b7280;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 7px 0;
+}
+
+.delete-warning {
+    color: #dc2626 !important;
+}
+
+.delete-confirmation-popup .popup-actions {
+    justify-content: center;
+}
+
+
+/* ============================================================
+   LOADING / ERROR
+   ============================================================ */
+
+.assignment-loading {
+    text-align: center;
+    padding: 80px;
+    color: #6b7280;
+}
+
+.assignment-error {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.back-button {
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+
+@media (max-width: 900px) {
+
+    .assignment-info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .assignment-details-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .assignment-details-page {
+        padding: 18px;
+    }
+
+    .assignment-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .teacher-assignment-file {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .submission-summary-card {
+        flex-wrap: wrap;
+    }
+
+    .submission-summary-text {
+        width: 100%;
+        margin-left: 0;
+    }
+
+}

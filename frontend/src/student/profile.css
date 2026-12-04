@@ -1,0 +1,220 @@
+.student-profile-page {
+    padding: 30px;
+    min-height: 100vh;
+    background: #f7f8fa;
+}
+
+/* HEADER */
+
+.student-profile-header {
+    margin-bottom: 25px;
+}
+
+.student-profile-header h1 {
+    margin: 0 0 5px;
+    font-size: 28px;
+    color: #1f2937;
+}
+
+.student-profile-header p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+
+/* ALERTS */
+
+.student-profile-alert {
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+.student-profile-alert.error {
+    background: #fee2e2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+}
+
+.student-profile-alert.success {
+    background: #dcfce7;
+    color: #15803d;
+    border: 1px solid #bbf7d0;
+}
+
+
+/* CARD */
+
+.student-profile-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+
+/* CARD HEADER */
+
+.student-profile-card-header {
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.student-profile-card-header h2 {
+    margin: 0 0 5px;
+    font-size: 19px;
+    color: #111827;
+}
+
+.student-profile-card-header p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+
+/* GRID */
+
+.student-profile-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+
+/* FIELD */
+
+.student-profile-field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.student-profile-field.full-width {
+    grid-column: 1 / -1;
+}
+
+.student-profile-field label {
+    font-size: 13px;
+    color: #374151;
+    font-weight: 600;
+}
+
+.student-profile-field input,
+.student-profile-field textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    background: white;
+    color: #111827;
+    font-size: 13px;
+    outline: none;
+    font-family: inherit;
+}
+
+.student-profile-field input:focus,
+.student-profile-field textarea:focus {
+    border-color: #2563eb;
+}
+
+.student-profile-field textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+
+/* READ ONLY */
+
+.student-profile-field input:disabled {
+    background: #f3f4f6;
+    color: #6b7280;
+    cursor: not-allowed;
+    border-color: #e5e7eb;
+}
+
+
+/* ACTIONS */
+
+.student-profile-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 5px;
+    margin-bottom: 30px;
+}
+
+.student-profile-update-button {
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.student-profile-update-button:hover {
+    background: #1d4ed8;
+}
+
+.student-profile-update-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* LOADING */
+
+.student-profile-message {
+    text-align: center;
+    padding: 80px 20px;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.student-profile-message.error {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .student-profile-page {
+        padding: 20px;
+    }
+
+    .student-profile-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .student-profile-field.full-width {
+        grid-column: auto;
+    }
+
+    .student-profile-card {
+        padding: 18px;
+    }
+
+    .student-profile-header h1 {
+        font-size: 24px;
+    }
+
+    .student-profile-actions {
+        justify-content: stretch;
+    }
+
+    .student-profile-update-button {
+        width: 100%;
+    }
+}

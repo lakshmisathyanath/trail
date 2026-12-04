@@ -1,0 +1,143 @@
+.header {
+  width: 100%;
+  height: 68px;
+
+  margin: 0;
+  padding: 0 30px;
+
+  background: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-bottom: 1px solid #eef1f5;
+
+  box-sizing: border-box;
+}
+
+
+/* LEFT SIDE */
+
+.header-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.header-left h2 {
+  margin: 0;
+
+  font-size: 18px;
+  font-weight: 600;
+
+  color: #172554;
+
+  letter-spacing: -0.2px;
+}
+
+.header-left p {
+  margin: 3px 0 0;
+
+  font-size: 11px;
+  font-weight: 400;
+
+  color: #94a3b8;
+}
+
+
+/* RIGHT SIDE */
+
+.header-right {
+  display: flex;
+  align-items: center;
+
+  gap: 18px;
+}
+
+
+/* NOTIFICATION */
+
+.notification-button {
+  width: 36px;
+  height: 36px;
+
+  border: none;
+
+  background: #f8fafc;
+
+  border-radius: 9px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  font-size: 15px;
+
+  transition: all 0.2s ease;
+}
+
+.notification-button:hover {
+  background: #eaf2ff;
+}
+
+
+/* ADMIN PROFILE */
+
+.admin-profile {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  padding-left: 16px;
+
+  border-left: 1px solid #eef1f5;
+}
+
+
+/* ADMIN AVATAR */
+
+.admin-avatar {
+  width: 36px;
+  height: 36px;
+
+  border-radius: 9px;
+
+  background: #eaf2ff;
+
+  color: #1646a0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 14px;
+  font-weight: 700;
+}
+
+
+/* ADMIN DETAILS */
+
+.admin-details {
+  display: flex;
+  flex-direction: column;
+
+  gap: 2px;
+}
+
+.admin-details strong {
+  font-size: 12px;
+  font-weight: 600;
+
+  color: #1e293b;
+}
+
+.admin-details span {
+  font-size: 10px;
+  font-weight: 400;
+
+  color: #94a3b8;
+}

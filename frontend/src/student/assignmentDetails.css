@@ -1,0 +1,551 @@
+.student-assignment-details-page {
+    padding: 30px;
+    min-height: 100vh;
+    background: #f7f8fa;
+}
+
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+
+.student-assignment-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+
+.student-assignment-header h1 {
+    margin: 8px 0 5px;
+    font-size: 28px;
+    color: #1f2937;
+}
+
+.student-assignment-header p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.student-back-link {
+    border: none;
+    background: none;
+    padding: 0;
+    color: #2563eb;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.student-back-link:hover {
+    color: #1d4ed8;
+}
+
+
+/* ============================================================
+   ALERTS
+   ============================================================ */
+
+.student-assignment-alert {
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+.student-assignment-alert.error {
+    background: #fee2e2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+}
+
+.student-assignment-alert.success {
+    background: #dcfce7;
+    color: #15803d;
+    border: 1px solid #bbf7d0;
+}
+
+
+/* ============================================================
+   ASSIGNMENT DETAILS CARD
+   ============================================================ */
+
+.student-assignment-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.student-assignment-card-header {
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.student-assignment-card-header h2 {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 21px;
+    color: #111827;
+}
+
+
+/* ============================================================
+   ASSIGNMENT STATUS
+   ============================================================ */
+
+.assignment-status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.assignment-status.active {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.assignment-status.closed {
+    background: #f3f4f6;
+    color: #6b7280;
+}
+
+
+/* ============================================================
+   INFO GRID
+   ============================================================ */
+
+.student-assignment-info-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 25px 0;
+}
+
+.student-assignment-info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.student-assignment-info-item span {
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.student-assignment-info-item strong {
+    color: #111827;
+    font-size: 15px;
+}
+
+
+/* ============================================================
+   ASSIGNMENT FILE
+   ============================================================ */
+
+.student-assignment-file {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 16px;
+
+    background: #f8fafc;
+    border: 1px solid #e5e7eb;
+    border-radius: 9px;
+}
+
+.student-assignment-file > div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.student-assignment-file h3 {
+    margin: 0;
+    color: #111827;
+    font-size: 14px;
+}
+
+.student-assignment-file p {
+    margin: 4px 0 0;
+    font-size: 12px;
+    color: #6b7280;
+}
+
+
+/* ============================================================
+   DOWNLOAD BUTTON
+   ============================================================ */
+
+.student-download-button {
+    border: none;
+    background: #2563eb;
+    color: white;
+
+    padding: 9px 14px;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.student-download-button:hover {
+    background: #1d4ed8;
+}
+
+
+/* ============================================================
+   SUBMISSION CARD
+   ============================================================ */
+
+.student-submission-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.student-submission-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 20px;
+    padding-bottom: 18px;
+
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.student-submission-header h2 {
+    margin: 0;
+
+    font-size: 20px;
+    color: #111827;
+}
+
+
+/* ============================================================
+   SUBMISSION STATUS
+   ============================================================ */
+
+.submission-status {
+    display: inline-block;
+
+    padding: 5px 10px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.submission-status.submitted {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.submission-status.not-submitted {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+
+/* ============================================================
+   EXISTING SUBMISSION
+   ============================================================ */
+
+.existing-submission {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 16px;
+
+    margin-bottom: 20px;
+
+    background: #f8fafc;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 9px;
+}
+
+.existing-submission h3 {
+    margin: 0 0 5px;
+
+    color: #111827;
+    font-size: 14px;
+}
+
+.existing-submission p {
+    margin: 4px 0;
+
+    color: #4b5563;
+    font-size: 13px;
+
+    word-break: break-word;
+}
+
+.existing-submission small {
+    color: #6b7280;
+    font-size: 12px;
+}
+
+
+/* ============================================================
+   UPLOAD AREA
+   ============================================================ */
+
+.student-upload-area {
+    padding: 20px;
+
+    background: #f8fafc;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 9px;
+}
+
+.student-upload-area h3 {
+    margin: 0 0 6px;
+
+    color: #111827;
+    font-size: 15px;
+}
+
+.student-upload-area p {
+    margin: 0 0 17px;
+
+    color: #6b7280;
+    font-size: 13px;
+}
+
+
+/* ============================================================
+   FILE INPUT
+   ============================================================ */
+
+.student-upload-area input[type="file"] {
+    width: 100%;
+    max-width: 500px;
+
+    box-sizing: border-box;
+
+    padding: 9px;
+
+    background: white;
+
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+
+    font-size: 13px;
+}
+
+.student-upload-area input[type="file"]::file-selector-button {
+    border: none;
+
+    background: #eff6ff;
+    color: #2563eb;
+
+    padding: 7px 12px;
+
+    margin-right: 10px;
+
+    border-radius: 6px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.student-upload-area input[type="file"]::file-selector-button:hover {
+    background: #dbeafe;
+}
+
+
+/* ============================================================
+   SELECTED FILE
+   ============================================================ */
+
+.selected-file-name {
+    margin-top: 12px;
+
+    padding: 9px 12px;
+
+    background: white;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 7px;
+
+    color: #6b7280;
+
+    font-size: 12px;
+}
+
+.selected-file-name strong {
+    color: #111827;
+}
+
+
+/* ============================================================
+   SUBMIT BUTTON
+   ============================================================ */
+
+.student-submit-button {
+    border: none;
+
+    background: #2563eb;
+    color: white;
+
+    padding: 10px 16px;
+
+    margin-top: 16px;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.student-submit-button:hover {
+    background: #1d4ed8;
+}
+
+.student-submit-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* ============================================================
+   DEADLINE CLOSED
+   ============================================================ */
+
+.deadline-closed {
+    padding: 18px;
+
+    background: #f8fafc;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 9px;
+}
+
+.deadline-closed strong {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #374151;
+    font-size: 14px;
+}
+
+.deadline-closed p {
+    margin: 0;
+
+    color: #6b7280;
+    font-size: 13px;
+}
+
+
+/* ============================================================
+   LOADING
+   ============================================================ */
+
+.student-assignment-message {
+    text-align: center;
+
+    padding: 80px 20px;
+
+    color: #6b7280;
+
+    font-size: 14px;
+}
+
+.student-assignment-message.error {
+    background: #fee2e2;
+    color: #b91c1c;
+
+    padding: 15px;
+
+    border-radius: 8px;
+}
+
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+
+@media (max-width: 900px) {
+
+    .student-assignment-details-page {
+        padding: 25px;
+    }
+
+    .student-assignment-info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* ============================================================
+   MOBILE
+   ============================================================ */
+
+@media (max-width: 600px) {
+
+    .student-assignment-details-page {
+        padding: 18px;
+    }
+
+    .student-assignment-header {
+        flex-direction: column;
+    }
+
+    .student-assignment-header h1 {
+        font-size: 24px;
+    }
+
+    .student-assignment-card,
+    .student-submission-card {
+        padding: 18px;
+    }
+
+    .student-assignment-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .student-assignment-file,
+    .existing-submission {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .student-download-button {
+        width: 100%;
+    }
+
+    .student-submission-header {
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .student-upload-area {
+        padding: 16px;
+    }
+
+    .student-submit-button {
+        width: 100%;
+    }
+
+}

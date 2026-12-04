@@ -1,0 +1,708 @@
+/* ============================================================
+   TEACHER BATCH DETAILS
+   ============================================================ */
+
+.teacher-batch-page {
+  background: #f6f8fb;
+  min-height: calc(100vh - 60px);
+  padding: 28px 32px 40px;
+  box-sizing: border-box;
+}
+
+
+/* ============================================================
+   PAGE HEADER
+   ============================================================ */
+
+.teacher-batch-page-header {
+  background: #ffffff;
+  border: 1px solid #e5e9f0;
+  border-radius: 10px;
+  min-height: 82px;
+  padding: 18px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  box-sizing: border-box;
+  margin-bottom: 18px;
+}
+
+.teacher-batch-page-header h1 {
+  margin: 0 0 6px;
+  font-size: 21px;
+  font-weight: 600;
+  color: #1e3a8a;
+}
+
+.teacher-batch-page-header p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.teacher-batch-page-header p strong {
+  color: #374151;
+  font-weight: 600;
+}
+
+
+/* ============================================================
+   HEADER STATUS
+   ============================================================ */
+
+.teacher-header-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.teacher-status-badge {
+  min-width: 82px;
+  padding: 7px 13px;
+  border-radius: 5px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 600;
+  box-sizing: border-box;
+}
+
+.teacher-status-active {
+  background: #e8f7ee;
+  color: #16803c;
+}
+
+.teacher-status-completed {
+  background: #e8f0ff;
+  color: #2563eb;
+}
+
+.teacher-status-pending {
+  background: #fff5dc;
+  color: #a16207;
+}
+
+.teacher-status-cancelled {
+  background: #feecec;
+  color: #dc2626;
+}
+
+
+/* ============================================================
+   EDIT STATUS
+   ============================================================ */
+
+.teacher-edit-status-btn {
+  border: 1px solid #d8dee8;
+  background: #ffffff;
+  color: #374151;
+  border-radius: 5px;
+  padding: 7px 15px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.teacher-edit-status-btn:hover {
+  background: #f5f7fa;
+}
+
+.teacher-status-editor {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.teacher-status-editor select {
+  height: 34px;
+  border: 1px solid #d6dce5;
+  border-radius: 5px;
+  padding: 0 10px;
+  background: #ffffff;
+  color: #374151;
+  font-size: 12px;
+  outline: none;
+}
+
+.teacher-save-btn {
+  height: 34px;
+  border: none;
+  background: #2563eb;
+  color: #ffffff;
+  border-radius: 5px;
+  padding: 0 14px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.teacher-save-btn:hover {
+  background: #1d4ed8;
+}
+
+.teacher-save-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.teacher-cancel-btn {
+  height: 34px;
+  border: 1px solid #d8dee8;
+  background: #ffffff;
+  color: #4b5563;
+  border-radius: 5px;
+  padding: 0 13px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+
+/* ============================================================
+   TABS
+   ============================================================ */
+
+.teacher-batch-tabs {
+  display: flex;
+  gap: 4px;
+  background: #ffffff;
+  border: 1px solid #e5e9f0;
+  border-radius: 8px;
+  padding: 5px;
+  width: fit-content;
+  margin-bottom: 18px;
+}
+
+.teacher-tab {
+  border: none;
+  background: transparent;
+  color: #6b7280;
+  padding: 9px 18px;
+  border-radius: 5px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.teacher-tab:hover {
+  color: #2563eb;
+  background: #f5f8ff;
+}
+
+.teacher-tab.active {
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+
+/* ============================================================
+   INFORMATION CARD
+   ============================================================ */
+
+.teacher-info-card {
+  background: #ffffff;
+  border: 1px solid #e5e9f0;
+  border-radius: 10px;
+  margin-bottom: 18px;
+  overflow: hidden;
+}
+
+.teacher-card-title {
+  min-height: 50px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #e8ecf2;
+  color: #1e3a8a;
+  font-size: 14px;
+  font-weight: 600;
+  box-sizing: border-box;
+}
+
+.teacher-info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.teacher-info-item {
+  padding: 17px 20px;
+  border-right: 1px solid #edf0f4;
+  border-bottom: 1px solid #edf0f4;
+  min-height: 72px;
+  box-sizing: border-box;
+}
+
+.teacher-info-item:nth-child(4n) {
+  border-right: none;
+}
+
+.teacher-info-item:nth-last-child(-n + 4) {
+  border-bottom: none;
+}
+
+.teacher-info-item span {
+  display: block;
+  font-size: 11px;
+  color: #8a94a6;
+  margin-bottom: 7px;
+}
+
+.teacher-info-item strong {
+  display: block;
+  font-size: 13px;
+  color: #374151;
+  font-weight: 500;
+}
+
+
+/* ============================================================
+   STUDENT TITLE
+   ============================================================ */
+
+.student-title-row {
+  justify-content: space-between;
+}
+
+.teacher-student-count {
+  background: #eef4ff;
+  color: #2563eb;
+  padding: 5px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+
+/* ============================================================
+   STUDENT TABLE
+   ============================================================ */
+
+.teacher-student-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.teacher-student-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+}
+
+.teacher-student-table th {
+  height: 43px;
+  background: #f8fafc;
+  border-bottom: 1px solid #e5e9f0;
+  padding: 0 14px;
+  text-align: left;
+  font-size: 11px;
+  color: #667085;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.teacher-student-table td {
+  height: 54px;
+  padding: 0 14px;
+  border-bottom: 1px solid #edf0f4;
+  font-size: 12px;
+  color: #596273;
+  white-space: nowrap;
+}
+
+.teacher-student-table tbody tr:hover {
+  background: #fafcff;
+}
+
+.teacher-student-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.teacher-student-table th:first-child,
+.teacher-student-table td:first-child {
+  width: 45px;
+  text-align: center;
+}
+
+.student-id {
+  color: #2563eb !important;
+  font-weight: 500;
+}
+
+.student-name {
+  color: #374151 !important;
+  font-weight: 500;
+}
+
+
+/* ============================================================
+   STUDENT VIEW BUTTON
+   ============================================================ */
+
+.teacher-student-view-btn {
+  border: 1px solid #cfd8e6;
+  background: #ffffff;
+  color: #2563eb;
+  border-radius: 5px;
+  padding: 6px 14px;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.teacher-student-view-btn:hover {
+  background: #eef4ff;
+  border-color: #b8c8e3;
+}
+
+
+/* ============================================================
+   EMPTY / LOADING / ERROR
+   ============================================================ */
+
+.teacher-empty {
+  padding: 35px 20px;
+  text-align: center;
+  color: #8a94a6;
+  font-size: 13px;
+}
+
+.teacher-batch-loading {
+  background: #ffffff;
+  border: 1px solid #e5e9f0;
+  border-radius: 10px;
+  padding: 60px 20px;
+  text-align: center;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.teacher-batch-error {
+  background: #ffffff;
+  border: 1px solid #f0d1d1;
+  border-radius: 10px;
+  padding: 25px;
+  color: #dc2626;
+  font-size: 13px;
+}
+
+
+/* ============================================================
+   SYLLABUS
+   ============================================================ */
+
+.teacher-topic-list {
+  width: 100%;
+}
+
+.teacher-topic-row {
+  min-height: 70px;
+  padding: 13px 20px;
+  border-bottom: 1px solid #edf0f4;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-sizing: border-box;
+}
+
+.teacher-topic-row:last-child {
+  border-bottom: none;
+}
+
+.teacher-topic-number {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  border-radius: 6px;
+  background: #eef4ff;
+  color: #2563eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.teacher-topic-content {
+  flex: 1;
+}
+
+.teacher-topic-name {
+  font-size: 13px;
+  color: #374151;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.teacher-topic-module {
+  font-size: 11px;
+  color: #8a94a6;
+}
+
+.teacher-topic-duration {
+  color: #667085;
+  font-size: 11px;
+  padding: 5px 9px;
+  background: #f5f6f8;
+  border-radius: 4px;
+}
+
+
+/* ============================================================
+   STUDENT MODAL
+   ============================================================ */
+
+.teacher-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.42);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.teacher-student-modal {
+  width: 600px;
+  max-width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 15px 45px rgba(15, 23, 42, 0.18);
+}
+
+.teacher-modal-header {
+  min-height: 72px;
+  padding: 0 20px;
+  border-bottom: 1px solid #e7ebf0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.teacher-modal-header h2 {
+  margin: 0 0 4px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e3a8a;
+}
+
+.teacher-modal-header p {
+  margin: 0;
+  color: #8a94a6;
+  font-size: 11px;
+}
+
+.teacher-modal-close {
+  width: 30px;
+  height: 30px;
+  border: none;
+  background: #f4f6f8;
+  border-radius: 5px;
+  color: #667085;
+  font-size: 20px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.teacher-modal-close:hover {
+  background: #e9edf2;
+}
+
+
+/* ============================================================
+   STUDENT PROFILE
+   ============================================================ */
+
+.teacher-modal-body {
+  padding: 22px;
+}
+
+.teacher-student-profile {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding-bottom: 20px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.teacher-profile-avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #eef4ff;
+  color: #2563eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.teacher-student-profile h3 {
+  margin: 0 0 4px;
+  color: #374151;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.teacher-student-profile p {
+  margin: 0;
+  color: #8a94a6;
+  font-size: 11px;
+}
+
+
+/* ============================================================
+   MODAL DETAILS
+   ============================================================ */
+
+.teacher-modal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border: 1px solid #e6eaf0;
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+.teacher-modal-grid > div {
+  min-height: 67px;
+  padding: 12px 15px;
+  border-right: 1px solid #e6eaf0;
+  border-bottom: 1px solid #e6eaf0;
+  box-sizing: border-box;
+}
+
+.teacher-modal-grid > div:nth-child(2n) {
+  border-right: none;
+}
+
+.teacher-modal-grid > div:nth-last-child(-n + 2) {
+  border-bottom: none;
+}
+
+.teacher-modal-grid span {
+  display: block;
+  color: #8a94a6;
+  font-size: 10px;
+  margin-bottom: 7px;
+}
+
+.teacher-modal-grid strong {
+  display: block;
+  color: #374151;
+  font-size: 12px;
+  font-weight: 500;
+  word-break: break-word;
+}
+
+
+/* ============================================================
+   MODAL FOOTER
+   ============================================================ */
+
+.teacher-modal-footer {
+  padding: 13px 20px;
+  border-top: 1px solid #e7ebf0;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.teacher-modal-footer button {
+  border: 1px solid #d6dce5;
+  background: #ffffff;
+  color: #4b5563;
+  border-radius: 5px;
+  padding: 7px 17px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.teacher-modal-footer button:hover {
+  background: #f6f8fb;
+}
+
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+
+@media (max-width: 1000px) {
+
+  .teacher-info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .teacher-info-item:nth-child(4n) {
+    border-right: 1px solid #edf0f4;
+  }
+
+  .teacher-info-item:nth-child(2n) {
+    border-right: none;
+  }
+
+  .teacher-info-item:nth-last-child(-n + 4) {
+    border-bottom: 1px solid #edf0f4;
+  }
+
+  .teacher-info-item:nth-last-child(-n + 2) {
+    border-bottom: none;
+  }
+
+}
+
+
+@media (max-width: 700px) {
+
+  .teacher-batch-page {
+    padding: 18px 15px 30px;
+  }
+
+  .teacher-batch-page-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .teacher-header-status {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .teacher-batch-tabs {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .teacher-tab {
+    flex: 1;
+  }
+
+  .teacher-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .teacher-info-item,
+  .teacher-info-item:nth-child(2n),
+  .teacher-info-item:nth-child(4n) {
+    border-right: none;
+    border-bottom: 1px solid #edf0f4;
+  }
+
+  .teacher-info-item:last-child {
+    border-bottom: none;
+  }
+
+  .teacher-modal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .teacher-modal-grid > div,
+  .teacher-modal-grid > div:nth-child(2n) {
+    border-right: none;
+    border-bottom: 1px solid #e6eaf0;
+  }
+
+  .teacher-modal-grid > div:last-child {
+    border-bottom: none;
+  }
+
+}

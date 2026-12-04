@@ -1,0 +1,458 @@
+.time-slot-page {
+
+  width: 100%;
+
+}
+
+.time-slot-header {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 25px;
+
+}
+
+.time-slot-header h1 {
+
+  color: #253751;
+
+  margin: 0 0 6px;
+
+  font-size: 26px;
+
+}
+
+.time-slot-header p {
+
+  margin: 5px 0 0;
+
+  color: #777;
+
+}
+
+.add-time-slot-button {
+
+  border: none;
+
+  background-color: #223356;
+
+  color: white;
+
+  padding: 12px 20px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  font-size: 14px;
+
+}
+
+.add-time-slot-button:hover {
+
+  background-color: #223356;
+
+}
+
+.time-slot-list-container {
+
+  background-color: white;
+
+  border-radius: 12px;
+
+  padding: 25px;
+
+  margin-bottom: 25px;
+
+}
+
+.time-slot-list-header {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 25px;
+
+}
+
+.time-slot-list-header h2 {
+
+  color: #1f2937;
+
+  margin: 0;
+
+  font-size: 20px;
+
+}
+
+.time-slot-list-header span {
+
+  color: #6b7280;
+
+  font-size: 14px;
+
+}
+
+.time-slot-table {
+
+  width: 100%;
+
+  border-collapse: collapse;
+
+}
+
+.time-slot-table th,
+
+.time-slot-table td {
+
+  padding: 14px;
+
+  text-align: left;
+
+  border-bottom: 1px solid #e5e7eb;
+
+  font-size: 14px;
+
+}
+
+.time-slot-table th {
+
+  color: #374151;
+
+  background-color: #f9fafb;
+
+}
+
+.time-slot-table td {
+
+  color: #374151;
+
+}
+
+.time-slot-table tr:last-child td {
+
+  border-bottom: none;
+
+}
+
+.slot-status {
+
+  display: inline-block;
+
+  padding: 6px 10px;
+
+  border-radius: 6px;
+
+  font-size: 12px;
+
+  font-weight: 600;
+
+}
+
+.slot-status.available {
+
+  background-color: #dcfce7;
+
+  color: #15803d;
+
+}
+
+.slot-status.full {
+
+  background-color: #fee2e2;
+
+  color: #b91c1c;
+
+}
+
+.delete-time-slot-button {
+
+  border: none;
+
+  background: #fee2e2;
+
+  color: #b91c1c;
+
+  padding: 7px 12px;
+
+  border-radius: 6px;
+
+  font-size: 12px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+}
+
+.delete-time-slot-button:hover {
+
+  background: #fecaca;
+
+}
+
+
+/* =========================================
+
+   TIME SLOT POPUP OVERLAY
+
+========================================= */
+
+.time-slot-modal-overlay {
+
+  position: fixed;
+
+  top: 0;
+
+  left: 0;
+
+  width: 100%;
+
+  height: 100%;
+
+  background: rgba(0, 0, 0, 0.45);
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  z-index: 9999;
+
+}
+
+
+/* =========================================
+
+   TIME SLOT POPUP
+
+========================================= */
+
+.time-slot-modal {
+
+  width: 500px;
+
+  max-width: 90%;
+
+  background: white;
+
+  border-radius: 12px;
+
+  padding: 25px;
+
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+
+  animation: timeSlotPopupOpen 0.2s ease;
+
+}
+
+
+/* =========================================
+
+   POPUP ANIMATION
+
+========================================= */
+
+@keyframes timeSlotPopupOpen {
+
+  from {
+
+    opacity: 0;
+
+    transform: scale(0.95);
+
+  }
+
+  to {
+
+    opacity: 1;
+
+    transform: scale(1);
+
+  }
+
+}
+
+
+/* =========================================
+
+   POPUP HEADER
+
+========================================= */
+
+.time-slot-modal-header {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 20px;
+
+}
+
+.time-slot-modal-header h2 {
+
+  margin: 0;
+
+  color: #223356;
+
+}
+
+.time-slot-modal-header p {
+
+  margin: 5px 0 0;
+
+  color: #777;
+
+  font-size: 13px;
+
+}
+
+
+/* =========================================
+
+   CLOSE BUTTON
+
+========================================= */
+
+.time-slot-modal .close-button {
+
+  border: none;
+
+  background: transparent;
+
+  font-size: 28px;
+
+  cursor: pointer;
+
+  color: #555;
+
+  line-height: 1;
+
+}
+
+.time-slot-modal .close-button:hover {
+
+  color: #000;
+
+}
+
+
+/* =========================================
+
+   MODAL FORM
+
+========================================= */
+
+.time-slot-modal .time-slot-form-group {
+
+  margin-bottom: 15px;
+
+}
+
+.time-slot-modal .time-slot-form-group label {
+
+  display: block;
+
+  margin-bottom: 6px;
+
+  font-weight: 600;
+
+}
+
+.time-slot-modal .time-slot-form-group input {
+
+  width: 100%;
+
+  box-sizing: border-box;
+
+  padding: 10px 12px;
+
+  border: 1px solid #d5d5d5;
+
+  border-radius: 6px;
+
+  font-size: 14px;
+
+  outline: none;
+
+}
+
+.time-slot-modal .time-slot-form-group input:focus {
+
+  border-color: #2563eb;
+
+}
+
+
+/* =========================================
+
+   MODAL BUTTONS
+
+========================================= */
+
+.time-slot-form-actions {
+
+  display: flex;
+
+  justify-content: flex-end;
+
+  gap: 10px;
+
+  margin-top: 20px;
+
+}
+
+.time-slot-modal .cancel-button {
+
+  border: none;
+
+  background-color: #e5e7eb;
+
+  color: #374151;
+
+  padding: 10px 16px;
+
+  border-radius: 7px;
+
+  cursor: pointer;
+
+}
+
+.time-slot-modal .save-button {
+
+  border: none;
+
+  background-color: #223356;
+
+  color: white;
+
+  padding: 10px 16px;
+
+  border-radius: 7px;
+
+  cursor: pointer;
+
+}
+
+.time-slot-modal .cancel-button:hover {
+
+  background-color: #d1d5db;
+
+}
+
+.time-slot-modal .save-button:hover {
+
+  background-color: #1f2937;
+
+}

@@ -1,0 +1,405 @@
+.student-dashboard-page {
+    padding: 30px;
+    min-height: 100vh;
+    background: #f7f8fa;
+}
+
+
+/* WELCOME */
+
+.student-dashboard-welcome {
+    margin-bottom: 25px;
+}
+
+.student-dashboard-welcome h1 {
+    margin: 0 0 6px;
+    font-size: 28px;
+    color: #1f2937;
+}
+
+.student-dashboard-welcome p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+
+/* COURSE CARD */
+
+.student-dashboard-course-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.student-dashboard-course-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.dashboard-label {
+    display: block;
+    margin-bottom: 6px;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.student-dashboard-course-main h2 {
+    margin: 0;
+    font-size: 21px;
+    color: #111827;
+}
+
+
+/* STATUS */
+
+.dashboard-status {
+    padding: 6px 11px;
+    border-radius: 20px;
+    background: #f3f4f6;
+    color: #6b7280;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.dashboard-status.active {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+
+/* COURSE INFO */
+
+.student-dashboard-course-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding-top: 20px;
+}
+
+.student-dashboard-course-grid div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.student-dashboard-course-grid span {
+    color: #6b7280;
+    font-size: 12px;
+}
+
+.student-dashboard-course-grid strong {
+    color: #111827;
+    font-size: 14px;
+}
+
+
+/* SUMMARY */
+
+.student-dashboard-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.student-dashboard-summary-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.student-dashboard-summary-card span {
+    display: block;
+    margin-bottom: 8px;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.student-dashboard-summary-card strong {
+    color: #111827;
+    font-size: 22px;
+}
+
+
+/* CONTENT */
+
+.student-dashboard-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+
+/* SECTION */
+
+.student-dashboard-section {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.student-dashboard-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.student-dashboard-section-header h2 {
+    margin: 0 0 5px;
+    color: #111827;
+    font-size: 19px;
+}
+
+.student-dashboard-section-header p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.student-dashboard-section-header button {
+    border: none;
+    background: none;
+    color: #2563eb;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.student-dashboard-section-header button:hover {
+    color: #1d4ed8;
+}
+
+
+/* ASSIGNMENTS */
+
+.student-dashboard-assignment-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.student-dashboard-assignment {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.student-dashboard-assignment:last-child {
+    border-bottom: none;
+}
+
+.student-dashboard-assignment h3 {
+    margin: 0 0 5px;
+    color: #111827;
+    font-size: 14px;
+}
+
+.student-dashboard-assignment p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 12px;
+}
+
+.student-dashboard-assignment-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.dashboard-submission {
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.dashboard-submission.submitted {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.dashboard-submission.pending {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+.student-dashboard-assignment-right button {
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 7px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.student-dashboard-assignment-right button:hover {
+    background: #1d4ed8;
+}
+
+
+/* PAYMENTS */
+
+.student-dashboard-payment-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.student-dashboard-payment {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.student-dashboard-payment:last-child {
+    border-bottom: none;
+}
+
+.student-dashboard-payment div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.student-dashboard-payment strong {
+    color: #111827;
+    font-size: 14px;
+}
+
+.student-dashboard-payment span {
+    color: #6b7280;
+    font-size: 12px;
+}
+
+
+/* QUICK ACTIONS */
+
+.student-dashboard-actions {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.student-dashboard-actions button {
+    border: 1px solid #dbeafe;
+    background: #eff6ff;
+    color: #2563eb;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.student-dashboard-actions button:hover {
+    background: #dbeafe;
+}
+
+
+/* EMPTY */
+
+.student-dashboard-empty {
+    padding: 25px 10px;
+    text-align: center;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+
+/* LOADING */
+
+.student-dashboard-message {
+    text-align: center;
+    padding: 80px 20px;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.student-dashboard-message.error {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+
+    .student-dashboard-course-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .student-dashboard-summary-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .student-dashboard-content {
+        grid-template-columns: 1fr;
+    }
+
+    .student-dashboard-actions {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .student-dashboard-page {
+        padding: 18px;
+    }
+
+    .student-dashboard-welcome h1 {
+        font-size: 24px;
+    }
+
+    .student-dashboard-course-card,
+    .student-dashboard-section {
+        padding: 18px;
+    }
+
+    .student-dashboard-course-main {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .student-dashboard-course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .student-dashboard-summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .student-dashboard-assignment {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .student-dashboard-assignment-right {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .student-dashboard-actions {
+        grid-template-columns: 1fr;
+    }
+}

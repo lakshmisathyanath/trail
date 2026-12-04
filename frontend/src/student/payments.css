@@ -1,0 +1,302 @@
+.student-payments-page {
+  padding: 28px 32px;
+}
+
+
+/* PAGE HEADER */
+
+.payments-page-header {
+  margin-bottom: 24px;
+}
+
+.payments-page-header h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.payments-page-header p {
+  margin: 6px 0 0;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+
+/* COURSE INFO */
+
+.payment-course-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.payment-course-info > div {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 16px 18px;
+}
+
+.payment-course-info span {
+  display: block;
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 7px;
+}
+
+.payment-course-info strong {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+
+/* SUMMARY */
+
+.payment-summary-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(5, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.payment-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.payment-card span {
+  display: block;
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.payment-card strong {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.payment-card.paid {
+  border-left: 4px solid #16a34a;
+}
+
+.payment-card.paid strong {
+  color: #15803d;
+}
+
+.payment-card.outstanding {
+  border-left: 4px solid #f59e0b;
+}
+
+.payment-card.outstanding strong {
+  color: #d97706;
+}
+
+
+/* SECTIONS */
+
+.payment-details-section,
+.payment-history-section {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  margin-bottom: 24px;
+  overflow: hidden;
+}
+
+.section-title {
+  padding: 18px 20px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.section-title h2 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+
+/* PAYMENT DETAILS */
+
+.payment-details-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(4, 1fr);
+  gap: 0;
+}
+
+.detail-item {
+  padding: 18px 20px;
+  border-right: 1px solid #e5e7eb;
+}
+
+.detail-item:last-child {
+  border-right: none;
+}
+
+.detail-item span {
+  display: block;
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 7px;
+}
+
+.detail-item strong {
+  font-size: 14px;
+  color: #1f2937;
+  font-weight: 500;
+}
+
+
+/* TABLE */
+
+.payment-table-wrapper {
+  overflow-x: auto;
+}
+
+.payment-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.payment-table th {
+  text-align: left;
+  padding: 14px 20px;
+  background: #f9fafb;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 12px;
+  font-weight: 600;
+  color: #6b7280;
+}
+
+.payment-table td {
+  padding: 15px 20px;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 13px;
+  color: #374151;
+}
+
+.payment-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.payment-table tbody tr:hover {
+  background: #fafafa;
+}
+
+.amount-cell {
+  font-weight: 600;
+  color: #1f2937 !important;
+}
+
+
+/* LOADING */
+
+.payments-loading {
+  padding: 40px;
+  text-align: center;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+
+/* ERROR */
+
+.payments-error {
+  background: #fff7f7;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  padding: 18px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+
+/* EMPTY */
+
+.no-payments {
+  padding: 35px;
+  text-align: center;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+
+  .payment-summary-grid {
+    grid-template-columns:
+      repeat(3, 1fr);
+  }
+
+  .payment-course-info {
+    grid-template-columns:
+      1fr 1fr;
+  }
+
+  .payment-course-info > div:last-child {
+    grid-column: span 2;
+  }
+
+  .payment-details-grid {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+  .detail-item:nth-child(2) {
+    border-right: none;
+  }
+
+  .detail-item:nth-child(3) {
+    border-top: 1px solid #e5e7eb;
+  }
+
+  .detail-item:nth-child(4) {
+    border-top: 1px solid #e5e7eb;
+  }
+
+}
+
+
+@media (max-width: 700px) {
+
+  .student-payments-page {
+    padding: 20px;
+  }
+
+  .payment-summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .payment-course-info {
+    grid-template-columns: 1fr;
+  }
+
+  .payment-course-info > div:last-child {
+    grid-column: auto;
+  }
+
+  .payment-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-item {
+    border-right: none;
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .detail-item:last-child {
+    border-bottom: none;
+  }
+
+}
