@@ -1,0 +1,629 @@
+/* =========================
+   FEES PAGE
+========================= */
+
+.fees-page {
+    width: 100%;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.fees-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.fees-header h1 {
+    color: #1f2937;
+    margin: 0 0 6px;
+    font-size: 26px;
+}
+
+.fees-header p {
+    margin: 5px 0 0;
+    color: #777;
+}
+
+
+/* =========================
+   PENDING BUTTON
+========================= */
+
+.pending-btn {
+    border: none;
+    background-color: #234180;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.pending-btn:hover {
+    background-color: #1f2937;
+}
+
+
+/* =========================
+   SEARCH + FILTERS
+========================= */
+
+.fees-filters {
+    background: white;
+    border-radius: 12px;
+    padding: 18px 25px;
+    margin-bottom: 20px;
+
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.fees-filters input,
+.fees-filters select {
+    padding: 11px 14px;
+
+    border: 1px solid #ddd;
+    border-radius: 6px;
+
+    box-sizing: border-box;
+
+    font-size: 14px;
+    background-color: white;
+}
+
+.fees-filters input {
+    flex: 1;
+    min-width: 250px;
+}
+
+.fees-filters select {
+    min-width: 160px;
+}
+
+.fees-filters input:focus,
+.fees-filters select:focus {
+    outline: none;
+    border-color: #234180;
+}
+
+
+/* =========================
+   FEES LIST
+========================= */
+
+.fees-table-container {
+    background-color: white;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.fees-table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.fees-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 950px;
+}
+
+.fees-table th,
+.fees-table td {
+    padding: 14px;
+
+    text-align: left;
+
+    border-bottom: 1px solid #eee;
+}
+
+.fees-table th {
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.fees-table td {
+    font-size: 14px;
+    color: #333;
+}
+
+
+/* =========================
+   VIEW BUTTON
+========================= */
+
+.view-btn {
+    padding: 6px 14px;
+
+    border: none;
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    background-color: #2563eb;
+    color: white;
+}
+
+.view-btn:hover {
+    background-color: #1d4ed8;
+}
+
+
+/* =========================
+   PAYMENT STATUS
+========================= */
+
+.pending {
+    color: #dc2626 !important;
+    font-weight: 600;
+}
+
+.paid {
+    color: #16a34a !important;
+    font-weight: 600;
+}
+
+
+/* =========================
+   NO DATA
+========================= */
+
+.no-data {
+    text-align: center !important;
+    padding: 30px !important;
+    color: #777 !important;
+}
+
+
+/* =========================
+   MODAL OVERLAY
+========================= */
+
+.modal-overlay {
+    position: fixed;
+
+    top: 0;
+    left: 255px;
+    right: 0;
+    bottom: 0;
+
+    background: rgba(17, 24, 39, 0.55);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+
+    z-index: 9999;
+}
+
+
+/* =========================
+   STUDENT FEE MODAL
+========================= */
+
+.fee-modal {
+    width: 850px;
+    max-width: 100%;
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    background: white;
+
+    border-radius: 10px;
+
+    padding: 28px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   ADD FEE / SETUP MODAL
+========================= */
+
+.add-fee-modal {
+    width: 450px;
+    max-width: 100%;
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    background: white;
+
+    border-radius: 10px;
+
+    padding: 28px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   MODAL HEADER
+========================= */
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+.modal-header h3 {
+    margin: 0;
+
+    color: #1f2937;
+
+    font-size: 22px;
+}
+
+.close-btn {
+    border: none;
+
+    background: transparent;
+
+    font-size: 28px;
+
+    cursor: pointer;
+
+    color: #555;
+}
+
+.close-btn:hover {
+    color: #1f2937;
+}
+
+
+/* =========================
+   STUDENT DETAILS
+========================= */
+
+.student-info {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 20px;
+
+    margin-bottom: 25px;
+}
+
+.student-info div {
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+.student-info label {
+    font-size: 13px;
+    color: #777;
+}
+
+.student-info strong {
+    font-size: 15px;
+    color: #1f2937;
+}
+
+
+/* =========================
+   FEE SUMMARY
+========================= */
+
+.fee-summary {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+.fee-summary div {
+    background-color: #f8fafc;
+
+    padding: 15px;
+
+    border-radius: 8px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 6px;
+}
+
+.fee-summary span {
+    font-size: 13px;
+    color: #777;
+}
+
+.fee-summary strong {
+    font-size: 17px;
+    color: #1f2937;
+}
+
+
+/* =========================
+   FEE ACTIONS
+========================= */
+
+.fee-actions {
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 10px;
+
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   SET FEE DETAILS BUTTON
+========================= */
+
+.setup-fee-btn {
+    padding: 8px 16px;
+
+    border: none;
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    background-color: #234180;
+    color: white;
+}
+
+.setup-fee-btn:hover {
+    background-color: #1f2937;
+}
+
+
+/* =========================
+   ADD FEE BUTTON
+========================= */
+
+.add-fee-btn {
+    padding: 8px 16px;
+
+    border: none;
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    background-color: #2563eb;
+    color: white;
+}
+
+.add-fee-btn:hover {
+    background-color: #1d4ed8;
+}
+
+.add-fee-btn:disabled {
+    background-color: #aaa;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================
+   PAYMENT HISTORY
+========================= */
+
+.fee-modal h4 {
+    color: #1f2937;
+
+    margin-top: 25px;
+    margin-bottom: 15px;
+
+    font-size: 18px;
+}
+
+.receipt-table-container {
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+.receipt-table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    min-width: 650px;
+}
+
+.receipt-table th,
+.receipt-table td {
+    padding: 14px;
+
+    text-align: left;
+
+    border-bottom: 1px solid #eee;
+}
+
+.receipt-table th {
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.receipt-table td {
+    font-size: 14px;
+    color: #333;
+}
+
+
+/* =========================
+   PAYMENT STUDENT INFO
+========================= */
+
+.payment-student {
+    background-color: #f8fafc;
+
+    padding: 15px;
+
+    border-radius: 8px;
+
+    margin-bottom: 20px;
+}
+
+.payment-student p {
+    margin: 6px 0;
+
+    font-size: 14px;
+
+    color: #333;
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+.add-fee-modal form {
+    display: flex;
+
+    flex-direction: column;
+}
+
+.add-fee-modal label {
+    font-size: 14px;
+
+    font-weight: 600;
+
+    margin-top: 12px;
+    margin-bottom: 7px;
+}
+
+.add-fee-modal input,
+.add-fee-modal select {
+    width: 100%;
+
+    padding: 11px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 6px;
+
+    box-sizing: border-box;
+
+    font-size: 14px;
+}
+
+.add-fee-modal input:focus,
+.add-fee-modal select:focus {
+    outline: none;
+
+    border-color: #234180;
+}
+
+
+/* =========================
+   SAVE BUTTON
+========================= */
+
+.save-fee-btn {
+    margin-top: 25px;
+
+    padding: 10px 18px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    background-color: #2563eb;
+
+    color: white;
+}
+
+.save-fee-btn:hover {
+    background-color: #1d4ed8;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 800px) {
+
+    .fees-header {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+
+    .fees-filters {
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+
+    .fees-filters input {
+        width: 100%;
+
+        min-width: 0;
+    }
+
+
+    .fees-filters select {
+        width: 100%;
+    }
+
+
+    .student-info {
+        grid-template-columns: 1fr;
+    }
+
+
+    .fee-summary {
+        grid-template-columns: 1fr;
+    }
+
+
+    .modal-overlay {
+        left: 0;
+
+        padding: 15px;
+    }
+
+
+    .fee-modal,
+    .add-fee-modal {
+        width: 100%;
+
+        padding: 20px;
+    }
+
+}

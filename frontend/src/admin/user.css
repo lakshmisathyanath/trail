@@ -1,0 +1,546 @@
+.user-page {
+
+  width: 100%;
+
+}
+
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.user-header {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 25px;
+
+}
+
+.user-header h1 {
+
+  color: #1f334e;
+
+  margin: 0 0 6px;
+
+  font-size: 26px;
+
+}
+
+.user-header p {
+
+  margin: 5px 0 0;
+
+  color: #777;
+
+}
+
+
+/* =========================================
+   ADD USER BUTTON
+========================================= */
+
+.add-user-button {
+
+  border: none;
+
+  background-color: #273e6e;
+
+  color: white;
+
+  padding: 12px 20px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  font-size: 14px;
+
+}
+
+.add-user-button:hover {
+
+  background-color: #1f2937;
+
+}
+
+
+/* =========================================
+   USER LIST
+========================================= */
+
+.user-list-container {
+
+  background-color: white;
+
+  border-radius: 12px;
+
+  padding: 25px;
+
+  margin-bottom: 25px;
+
+}
+
+.user-list-header {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 25px;
+
+}
+
+.user-list-header h2 {
+
+  color: #1f2937;
+
+  margin: 0;
+
+  font-size: 20px;
+
+}
+
+.user-list-header span {
+
+  color: #6b7280;
+
+  font-size: 14px;
+
+}
+
+
+/* =========================================
+   TABLE
+========================================= */
+
+.user-table {
+
+  width: 100%;
+
+  border-collapse: collapse;
+
+}
+
+.user-table th,
+
+.user-table td {
+
+  padding: 14px;
+
+  text-align: left;
+
+  border-bottom: 1px solid #e5e7eb;
+
+  font-size: 14px;
+
+}
+
+.user-table th {
+
+  color: #374151;
+
+  background-color: #f9fafb;
+
+}
+
+.user-table td {
+
+  color: #374151;
+
+}
+
+.user-table tr:last-child td {
+
+  border-bottom: none;
+
+}
+
+
+/* =========================================
+   STATUS
+========================================= */
+
+.user-status {
+
+  display: inline-block;
+
+  padding: 6px 10px;
+
+  border-radius: 6px;
+
+  font-size: 12px;
+
+  font-weight: 600;
+
+}
+
+.user-status.active {
+
+  background-color: #dcfce7;
+
+  color: #15803d;
+
+}
+
+.user-status.inactive {
+
+  background-color: #fee2e2;
+
+  color: #b91c1c;
+
+}
+
+
+/* =========================================
+   EDIT BUTTON
+========================================= */
+
+.edit-user-button {
+
+  border: none;
+
+  background: #eaf2ff;
+
+  color: #1646a0;
+
+  padding: 7px 12px;
+
+  border-radius: 6px;
+
+  font-size: 12px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  margin-right: 6px;
+
+}
+
+.edit-user-button:hover {
+
+  background: #dbeafe;
+
+}
+
+
+/* =========================================
+   DELETE BUTTON
+========================================= */
+
+.delete-user-button {
+
+  border: none;
+
+  background: #fee2e2;
+
+  color: #b91c1c;
+
+  padding: 7px 12px;
+
+  border-radius: 6px;
+
+  font-size: 12px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+}
+
+.delete-user-button:hover {
+
+  background: #fecaca;
+
+}
+
+
+/* =========================================
+   NO USERS
+========================================= */
+
+.no-users {
+
+  text-align: center !important;
+
+  padding: 40px !important;
+
+  color: #6b7280 !important;
+
+}
+
+
+/* =========================================
+   USER POPUP OVERLAY
+========================================= */
+
+.user-modal-overlay {
+
+  position: fixed;
+
+  top: 0;
+
+  left: 0;
+
+  width: 100%;
+
+  height: 100%;
+
+  background: rgba(0, 0, 0, 0.45);
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  z-index: 9999;
+
+}
+
+
+/* =========================================
+   USER POPUP
+========================================= */
+
+.user-modal {
+
+  width: 500px;
+
+  max-width: 90%;
+
+  background: white;
+
+  border-radius: 12px;
+
+  padding: 25px;
+
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+
+  animation: popupOpen 0.2s ease;
+
+}
+
+
+/* =========================================
+   POPUP ANIMATION
+========================================= */
+
+@keyframes popupOpen {
+
+  from {
+
+    opacity: 0;
+
+    transform: scale(0.95);
+
+  }
+
+  to {
+
+    opacity: 1;
+
+    transform: scale(1);
+
+  }
+
+}
+
+
+/* =========================================
+   POPUP HEADER
+========================================= */
+
+.user-modal-header {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 20px;
+
+}
+
+.user-modal-header h2 {
+
+  margin: 0;
+
+  color: #1f2937;
+
+}
+
+.user-modal-header p {
+
+  margin: 5px 0 0;
+
+  color: #777;
+
+  font-size: 13px;
+
+}
+
+
+/* =========================================
+   CLOSE BUTTON
+========================================= */
+
+.close-button {
+
+  border: none;
+
+  background: transparent;
+
+  font-size: 28px;
+
+  cursor: pointer;
+
+  color: #555;
+
+  line-height: 1;
+
+}
+
+.close-button:hover {
+
+  color: #000;
+
+}
+
+
+/* =========================================
+   MODAL FORM
+========================================= */
+
+.user-modal form {
+
+  width: 100%;
+
+}
+
+.user-form-group {
+
+  margin-bottom: 15px;
+
+}
+
+.user-form-group label {
+
+  display: block;
+
+  margin-bottom: 6px;
+
+  font-weight: 600;
+
+  font-size: 14px;
+
+  color: #374151;
+
+}
+
+.user-form-group input,
+
+.user-form-group select {
+
+  width: 100%;
+
+  box-sizing: border-box;
+
+  padding: 10px 12px;
+
+  border: 1px solid #d5d5d5;
+
+  border-radius: 6px;
+
+  font-size: 14px;
+
+  outline: none;
+
+}
+
+.user-form-group input:focus,
+
+.user-form-group select:focus {
+
+  border-color: #2563eb;
+
+}
+
+
+/* =========================================
+   FORM BUTTONS
+========================================= */
+
+.user-form-actions {
+
+  display: flex;
+
+  justify-content: flex-end;
+
+  gap: 10px;
+
+  margin-top: 20px;
+
+}
+
+
+/* =========================================
+   CANCEL BUTTON
+========================================= */
+
+.cancel-button {
+
+  border: none;
+
+  background-color: #e5e7eb;
+
+  color: #374151;
+
+  padding: 10px 16px;
+
+  border-radius: 7px;
+
+  cursor: pointer;
+
+}
+
+.cancel-button:hover {
+
+  background-color: #d1d5db;
+
+}
+
+
+/* =========================================
+   SAVE / UPDATE BUTTON
+========================================= */
+
+.save-user-button {
+
+  border: none;
+
+  background-color: #111827;
+
+  color: white;
+
+  padding: 10px 16px;
+
+  border-radius: 7px;
+
+  cursor: pointer;
+
+}
+
+.save-user-button:hover {
+
+  background-color: #1f2937;
+
+}

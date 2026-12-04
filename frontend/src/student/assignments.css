@@ -1,0 +1,340 @@
+/* ============================================================
+   STUDENT ASSIGNMENTS PAGE
+============================================================ */
+
+.student-assignments-page {
+  width: 100%;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+
+/* ============================================================
+   PAGE HEADER
+============================================================ */
+
+.assignments-page-header {
+  margin-bottom: 28px;
+}
+
+.assignments-page-header h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.assignments-page-header p {
+  margin: 7px 0 0;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+
+/* ============================================================
+   ASSIGNMENT GRID
+============================================================ */
+
+.assignments-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(330px, 1fr)
+  );
+  gap: 22px;
+}
+
+
+/* ============================================================
+   ASSIGNMENT CARD
+============================================================ */
+
+.assignment-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 22px;
+  box-sizing: border-box;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.assignment-card:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 8px 24px rgba(0, 0, 0, 0.06);
+
+  border-color: #d9dee7;
+}
+
+
+/* ============================================================
+   CARD HEADER
+============================================================ */
+
+.assignment-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+
+  margin-bottom: 22px;
+}
+
+.assignment-title {
+  min-width: 0;
+}
+
+.assignment-title h2 {
+  margin: 0;
+
+  font-size: 17px;
+  line-height: 1.4;
+  font-weight: 650;
+
+  color: #1f2937;
+
+  word-break: break-word;
+}
+
+
+/* ============================================================
+   ASSIGNMENT STATUS
+============================================================ */
+
+.assignment-status {
+  flex-shrink: 0;
+
+  padding: 5px 11px;
+
+  border-radius: 20px;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.assignment-status.active {
+  background: #ecfdf3;
+  color: #15803d;
+}
+
+.assignment-status.closed {
+  background: #f3f4f6;
+  color: #6b7280;
+}
+
+
+/* ============================================================
+   INFORMATION GRID
+============================================================ */
+
+.assignment-info-grid,
+.assignment-date-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+
+  padding-bottom: 18px;
+}
+
+.assignment-date-grid {
+  border-top: 1px solid #f0f1f3;
+  padding-top: 18px;
+}
+
+
+.assignment-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.assignment-info span {
+  font-size: 11px;
+  font-weight: 600;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.assignment-info strong {
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+
+  word-break: break-word;
+}
+
+
+/* ============================================================
+   CARD FOOTER
+============================================================ */
+
+.assignment-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding-top: 17px;
+
+  border-top: 1px solid #f0f1f3;
+}
+
+
+/* ============================================================
+   SUBMISSION STATUS
+============================================================ */
+
+.submission-status {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.submission-status.submitted {
+  color: #15803d;
+}
+
+.submission-status.not-submitted {
+  color: #6b7280;
+}
+
+
+/* ============================================================
+   VIEW BUTTON
+============================================================ */
+
+.assignment-view-button {
+  border: none;
+  background: #1f5eff;
+  color: #ffffff;
+
+  padding: 8px 18px;
+
+  border-radius: 7px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.assignment-view-button:hover {
+  background: #174dcc;
+}
+
+.assignment-view-button:active {
+  transform: scale(0.97);
+}
+
+
+/* ============================================================
+   LOADING
+============================================================ */
+
+.assignments-loading {
+  padding: 60px 20px;
+
+  text-align: center;
+
+  font-size: 14px;
+  color: #6b7280;
+}
+
+
+/* ============================================================
+   ERROR
+============================================================ */
+
+.assignments-error {
+  background: #fff7f7;
+
+  border: 1px solid #fecaca;
+
+  border-radius: 10px;
+
+  padding: 16px 18px;
+
+  color: #b91c1c;
+
+  font-size: 14px;
+}
+
+
+/* ============================================================
+   EMPTY STATE
+============================================================ */
+
+.assignments-empty {
+  background: #ffffff;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 12px;
+
+  padding: 55px 25px;
+
+  text-align: center;
+}
+
+.assignments-empty h3 {
+  margin: 0 0 8px;
+
+  font-size: 18px;
+  color: #374151;
+}
+
+.assignments-empty p {
+  margin: 0;
+
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+
+@media (max-width: 700px) {
+
+  .student-assignments-page {
+    padding: 20px;
+  }
+
+  .assignments-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+@media (max-width: 480px) {
+
+  .assignment-card {
+    padding: 18px;
+  }
+
+  .assignment-card-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .assignment-status {
+    align-self: flex-start;
+  }
+
+  .assignment-info-grid,
+  .assignment-date-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+}

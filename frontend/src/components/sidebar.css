@@ -1,0 +1,147 @@
+.sidebar {
+  width: 255px;
+  height: 100vh;
+
+  position: fixed;
+  left: 0;
+  top: 0;
+
+  background: #ffffff;
+
+  border-right: 1px solid #e9eef5;
+
+  display: flex;
+  flex-direction: column;
+
+  z-index: 100;
+
+  box-sizing: border-box;
+}
+
+/* BRAND */
+
+.sidebar-brand {
+  height: 105px;
+
+  padding: 22px 25px;
+
+  border-bottom: 1px solid #eef1f5;
+
+  box-sizing: border-box;
+}
+
+.brand-name {
+  font-size: 27px;
+  font-weight: 800;
+
+  color: #1646a0;
+
+  letter-spacing: -1px;
+}
+
+.brand-name span {
+  color: #f5a400;
+}
+
+.brand-subtitle {
+  margin-top: 3px;
+
+  font-size: 9px;
+  font-weight: 700;
+
+  letter-spacing: 1.5px;
+
+  color: #6b7280;
+}
+
+/* SECTION TITLE */
+
+.sidebar-section-title {
+  padding: 25px 25px 10px;
+
+  font-size: 10px;
+  font-weight: 700;
+
+  color: #9ca3af;
+
+  letter-spacing: 1.2px;
+}
+
+/* MENU */
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+
+  padding: 0 14px;
+
+  gap: 5px;
+}
+
+.sidebar-menu button,
+.logout-button {
+  width: 100%;
+  height: 46px;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  padding: 0 14px;
+
+  border-radius: 9px;
+
+  color: #64748b;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  text-align: left;
+
+  transition: all 0.2s ease;
+}
+
+.sidebar-menu button:hover {
+  background: #f1f6ff;
+  color: #1646a0;
+}
+
+.sidebar-menu button.active {
+  background: #eaf2ff;
+  color: #1646a0;
+
+  font-weight: 600;
+}
+
+.menu-icon {
+  width: 22px;
+
+  display: flex;
+  justify-content: center;
+
+  font-size: 18px;
+}
+
+/* BOTTOM */
+
+.sidebar-bottom {
+  margin-top: auto;
+
+  padding: 15px;
+
+  border-top: 1px solid #eef1f5;
+}
+
+.logout-button:hover {
+  background: #fff3f3;
+  color: #dc2626;
+}

@@ -1,0 +1,426 @@
+.teacher-assignments-page {
+    padding: 30px;
+}
+
+
+/* ==============================
+   HEADER
+   ============================== */
+
+.assignments-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.assignments-header h1 {
+    margin: 0;
+    font-size: 28px;
+    color: #1f2937;
+}
+
+.assignments-header p {
+    margin: 6px 0 0;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+
+/* ==============================
+   ADD BUTTON
+   ============================== */
+
+.add-assignment-btn {
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.add-assignment-btn:hover {
+    background: #1d4ed8;
+}
+
+
+/* ==============================
+   GRID
+   ============================== */
+
+.assignments-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fill,
+        minmax(330px, 1fr)
+    );
+    gap: 20px;
+}
+
+
+/* ==============================
+   CARD
+   ============================== */
+
+.assignment-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+/* ==============================
+   CARD HEADER
+   ============================== */
+
+.assignment-card-header {
+    padding: 18px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.assignment-card-header h3 {
+    margin: 0 0 6px;
+    font-size: 17px;
+    color: #111827;
+}
+
+.assignment-card-header span {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+
+/* ==============================
+   STATUS
+   ============================== */
+
+.assignment-status {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px !important;
+    font-weight: 500;
+}
+
+.assignment-status.active {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.assignment-status.inactive {
+    background: #f3f4f6;
+    color: #6b7280;
+}
+
+
+/* ==============================
+   BODY
+   ============================== */
+
+.assignment-card-body {
+    padding: 18px 20px;
+}
+
+.assignment-info {
+    margin-bottom: 15px;
+}
+
+.assignment-info:last-child {
+    margin-bottom: 0;
+}
+
+.assignment-info label {
+    display: block;
+    font-size: 12px;
+    color: #9ca3af;
+    margin-bottom: 4px;
+}
+
+.assignment-info p {
+    margin: 0;
+    font-size: 14px;
+    color: #374151;
+}
+
+
+/* ==============================
+   FOOTER
+   ============================== */
+
+.assignment-card-footer {
+    padding: 14px 20px;
+    border-top: 1px solid #f0f0f0;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.view-assignment-btn {
+    border: 1px solid #2563eb;
+    background: white;
+    color: #2563eb;
+    padding: 8px 18px;
+    border-radius: 5px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.view-assignment-btn:hover {
+    background: #eff6ff;
+}
+
+
+/* ==============================
+   EMPTY / LOADING
+   ============================== */
+
+.assignments-empty,
+.assignments-message {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 50px;
+    text-align: center;
+}
+
+.assignments-empty h3 {
+    margin: 0 0 8px;
+    color: #374151;
+}
+
+.assignments-empty p {
+    margin: 0;
+    color: #9ca3af;
+    font-size: 14px;
+}
+
+/* ============================================================
+   ADD ASSIGNMENT POPUP
+   ============================================================ */
+
+.assignment-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    background: rgba(0, 0, 0, 0.45);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 1000;
+
+    padding: 20px;
+}
+
+.assignment-modal {
+    width: 100%;
+    max-width: 700px;
+
+    max-height: 90vh;
+    overflow-y: auto;
+
+    background: white;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+.assignment-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    padding: 22px 25px;
+
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.assignment-modal-header h2 {
+    margin: 0;
+
+    font-size: 22px;
+
+    color: #1f2937;
+}
+
+.assignment-modal-header p {
+    margin: 6px 0 0;
+
+    font-size: 13px;
+
+    color: #6b7280;
+}
+
+.assignment-modal-close {
+    border: none;
+
+    background: transparent;
+
+    font-size: 28px;
+
+    line-height: 1;
+
+    color: #6b7280;
+
+    cursor: pointer;
+}
+
+.assignment-modal-close:hover {
+    color: #111827;
+}
+
+
+/* ============================================================
+   FORM
+   ============================================================ */
+
+.assignment-form {
+    padding: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    color: #374151;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 10px 12px;
+
+    border: 1px solid #d1d5db;
+
+    border-radius: 6px;
+
+    font-size: 14px;
+
+    outline: none;
+
+    background: white;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #2563eb;
+}
+
+.form-group small {
+    display: block;
+
+    margin-top: 6px;
+
+    font-size: 12px;
+
+    color: #9ca3af;
+}
+
+.form-row {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 18px;
+}
+
+
+/* ============================================================
+   FORM BUTTONS
+   ============================================================ */
+
+.assignment-form-actions {
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 10px;
+
+    padding-top: 5px;
+}
+
+.cancel-assignment-btn,
+.save-assignment-btn {
+    padding: 10px 18px;
+
+    border-radius: 6px;
+
+    font-size: 14px;
+
+    cursor: pointer;
+}
+
+.cancel-assignment-btn {
+    background: white;
+
+    border: 1px solid #d1d5db;
+
+    color: #374151;
+}
+
+.cancel-assignment-btn:hover {
+    background: #f9fafb;
+}
+
+.save-assignment-btn {
+    background: #2563eb;
+
+    border: 1px solid #2563eb;
+
+    color: white;
+}
+
+.save-assignment-btn:hover {
+    background: #1d4ed8;
+}
+
+.save-assignment-btn:disabled {
+    opacity: 0.6;
+
+    cursor: not-allowed;
+}
+
+
+/* ============================================================
+   MOBILE
+   ============================================================ */
+
+@media (max-width: 650px) {
+
+    .form-row {
+        grid-template-columns: 1fr;
+
+        gap: 0;
+    }
+
+    .assignment-modal {
+        max-height: 95vh;
+    }
+
+    .assignment-form {
+        padding: 20px;
+    }
+
+}
